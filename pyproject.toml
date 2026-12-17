@@ -1,0 +1,17 @@
+[project]
+name = "chicago-crimes-lab1"
+version = "0.1.0"
+requires-python = ">=3.12.10,<3.13"
+dependencies = [
+    "pandas>=2.2",
+    "polars>=1.0",
+    "pyarrow>=17.0",
+    "sqlalchemy>=2.0",
+    "psycopg2-binary>=2.9",
+    "python-dotenv>=1.0",
+    "jupyter>=1.0",
+    "matplotlib>=3.9",
+]
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.6"
